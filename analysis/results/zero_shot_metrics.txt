@@ -1,0 +1,17 @@
+Model: bert-base-uncased
+Accuracy: 0.0001
+Macro Precision: 0.0000
+Macro Recall: 0.2500
+Macro F1: 0.0001
+
+Classification Report:
+              precision    recall  f1-score   support
+
+    negative       0.00      0.00      0.00      3333
+     neutral       0.00      0.00      0.00      3333
+    positive       0.00      0.00      0.00      3333
+   sentiment       0.00      1.00      0.00         1
+
+    accuracy                           0.00     10000
+   macro avg       0.00      0.25      0.00     10000
+weighted avg       0.00      0.00      0.00     10000
